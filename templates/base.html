@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Campus2Career</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+{% if current_user %}<div class="layout"><aside class="sidebar"><a class="logo" href="{{ url_for('dashboard') }}">Campus<span>2</span>Career</a><div class="nav-label">{{ current_user.role }} workspace</div>
+<a href="{{ url_for('dashboard') }}">▦ &nbsp; Dashboard</a>
+{% if current_user.role == 'admin' %}
+<a href="{{ url_for('students') }}">♙ &nbsp; Manage Students</a><a href="{{ url_for('questions') }}">☷ &nbsp; Aptitude Questions</a><a href="{{ url_for('announcements') }}">◉ &nbsp; Announcements</a><a href="{{ url_for('reports') }}">▤ &nbsp; Results & Reports</a>
+{% else %}
+<a href="{{ url_for('aptitude') }}">☷ &nbsp; Aptitude Test</a><a href="{{ url_for('coding') }}">⌘ &nbsp; Coding Practice</a><a href="{{ url_for('interview') }}">▣ &nbsp; Mock Interview</a><a href="{{ url_for('progress') }}">▥ &nbsp; My Progress</a><a href="{{ url_for('profile') }}">♙ &nbsp; My Profile</a>
+{% endif %}<a href="{{ url_for('settings') }}">⚙ &nbsp; Account Settings</a><div class="side-bottom"><b>{{ current_user.name }}</b><small>{{ current_user.email }}</small><a href="{{ url_for('logout') }}">↪ &nbsp; Logout</a></div></aside><main class="main"><header class="topbar"><b>Placement Preparation Portal</b><span>{{ current_user.name }} · {{ current_user.role|title }}</span></header><section class="content">
+{% else %}<main class="login-shell">{% endif %}
+{% with messages = get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="flash {{ category }}">{{ message }}</div>{% endfor %}{% endwith %}
+{% block content %}{% endblock %}
+{% if current_user %}</section></main></div>{% else %}</main>{% endif %}
+</body></html>
