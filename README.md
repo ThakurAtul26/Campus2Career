@@ -1,5 +1,5 @@
 # Campus2Career — Full-stack Admin + Student Portal
-
+Live demo: https://atulthakur26.pythonanywhere.com
 A local full-stack prototype built with Flask, MySQL, SQLAlchemy, HTML, CSS and JavaScript.
 
 ## Features
