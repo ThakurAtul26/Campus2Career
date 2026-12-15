@@ -1,3 +1,6 @@
+<img width="898" height="981" alt="login png" src="https://github.com/user-attachments/assets/9e429cee-3c22-4ff0-be64-a5c84dc86788" />
+<img width="1905" height="1032" alt="admin png" src="https://github.com/user-attachments/assets/1f74f747-2305-437c-9845-add55eb29e89" />
+<img width="1897" height="1028" alt="student png" src="https://github.com/user-attachments/assets/7627e0e1-a7f9-44f1-9f5c-723253ecbc1f" />
 # Campus2Career — Full-stack Admin + Student Portal
 Live demo: https://atulthakur26.pythonanywhere.com
 A local full-stack prototype built with Flask, MySQL, SQLAlchemy, HTML, CSS and JavaScript.
