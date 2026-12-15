@@ -3,7 +3,7 @@
 <img width="1897" height="1028" alt="student png" src="https://github.com/user-attachments/assets/7627e0e1-a7f9-44f1-9f5c-723253ecbc1f" />
 # Campus2Career — Full-stack Admin + Student Portal
 Live demo: https://atulthakur26.pythonanywhere.com
-A local full-stack prototype built with Flask, MySQL, SQLAlchemy, HTML, CSS and JavaScript.
+A full-stack placement preparation portal built with Flask, SQLAlchemy (SQLite/MySQL), HTML, CSS and JavaScript.
 
 ## Features
 
